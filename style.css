@@ -1,0 +1,31 @@
+*{
+  font-family: "Playfair Display", serif;
+ }
+
+ nav {background-color: rgba(85, 79, 4, 0.703);}
+
+ .logo {width: 200px;
+height: 200px;}
+
+.link{text-decoration: none;
+color:rgb(227, 227, 169)}
+
+.listlink{list-style-type: none;
+}
+
+header{background-image:url(./media/pc.jpg);
+height: 80vh;
+background-size: cover;
+text-align: left;}
+
+h1{color: white;
+font-size: 60px;}
+
+.linkhome{color: white;
+text-decoration: underline;
+font-size: 30px;
+}
+
+.buttonart{color: white; background-color: rgba(225, 211, 12, 0.703);}
+
+.buttonart :hover {background-color: darkgrey;color: black;}
